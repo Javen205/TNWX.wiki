@@ -1,6 +1,4 @@
 
-
-
 <p align="center">
   <a href="https://www.npmjs.com/package/tnw" target="blank"><img src="https://github.com/Javen205/TNW/raw/master/docs/img/logo.png" width="410" alt="TNW Logo" /></a>
 </p>
@@ -8,7 +6,7 @@
  <a href="https://www.npmjs.com/package/tnw" target="_blank"><img src="https://img.shields.io/npm/l/tnw.svg?style=flat-square" alt="Package License" /></a>
 <a href="https://www.npmjs.com/package/tnw" target="_blank"><img src="https://img.shields.io/npm/v/tnw.svg?style=flat-square" alt="NPM Version" /></a>
 <a href="https://www.npmjs.com/package/tnw" target="_blank"><img src="https://img.shields.io/npm/dt/tnw.svg?style=flat-square" alt="NPM Downloads" /></a>
-<a href="https://javen205.gitee.io/ijpay/doc/contact.html" target="_blank"><img src="https://img.shields.io/badge/Donate-WeChat-%23ff3f59.svg?style=flat-square" alt="Donate-WeChat" /></a>
+<a href="https://github.com/Javen205/donate" target="_blank"><img src="https://img.shields.io/badge/Donate-WeChat-%23ff3f59.svg?style=flat-square" alt="Donate" /></a>
 </p>
 
 
@@ -31,8 +29,8 @@ $ npm i tnw
 ```
 
 2、完整示例
-- [Gitee 请点击这里](https://gitee.com/Javen205/TNW/tree/master/example) 
-- [Github 请点击这里](https://github.com/Javen205/TNW/tree/master/example) 
+- [Gitee 请点击这里](https://gitee.com/Javen205/TNW/tree/master/example/js) 
+- [Github 请点击这里](https://github.com/Javen205/TNW/tree/master/example/js) 
 
 ### 源码方式
 
@@ -60,8 +58,8 @@ $ npm run dev
 
 ### Nest 示例
 
-- [Gitee 请点击这里](https://gitee.com/Javen205/TNW/tree/master/nest)
-- [GitHub 请点击这里](https://github.com/Javen205/TNW/tree/master/nest)
+- [Gitee 请点击这里](https://gitee.com/Javen205/TNW/tree/master/example/nest)
+- [GitHub 请点击这里](https://github.com/Javen205/TNW/tree/master/example/nest)
 
 ## 开发进度
 
@@ -79,9 +77,3 @@ $ npm run dev
 - `pig` 宇宙最强微服务（架构师必备）：https://gitee.com/log4j/pig
 - `SpringBlade` 完整的线上解决方案（企业开发必备）：https://gitee.com/smallc/SpringBlade
 
-## 参考资料
-
-- [Node.js & Express 教程](http://www.runoob.com/nodejs/nodejs-tutorial.html)
-- [Java 版 jfinal-weixin](https://gitee.com/jfinal/jfinal-weixin)
-- [JavaScript + Node.js 版](https://github.com/SilenceHVK/wechatByNode)
-- [wechat-dev-with-nodejs](https://github.com/i5ting/wechat-dev-with-nodejs/blob/master/stuq.md)
